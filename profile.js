@@ -47,7 +47,7 @@ window.academicProfile = {
     {
       title: "Signaling Group Affiliation",
       status: "Early stage",
-      authors: "Jana Cahlíková", 
+      authors: "", 
       url: "", 
       year: "",
       abstract: ``,
