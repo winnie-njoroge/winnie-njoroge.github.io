@@ -20,7 +20,6 @@ function appendLinkedNames(container, text) {
     "CERGE-EI": "https://www.cerge-ei.cz/",
     "Michal Bauer": "https://sites.google.com/view/michal-bauer/home",
     "Julie Chytilová": "https://www.cerge-ei.cz/cs/researchers-cz/doc-phdr-julie-chytilova-phd",
-    "Jana Cahlíková": "http://janacahlikova.net/",
     "Edward Miguel": "https://emiguel.econ.berkeley.edu/"
   };
   for (const part of text.split(/(CERGE-EI|Michal Bauer|Julie Chytilová|Jana Cahlíková|Edward Miguel)/g)) {
