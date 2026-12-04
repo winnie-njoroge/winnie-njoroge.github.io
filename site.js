@@ -69,7 +69,7 @@ function paperList(target, papers, emptyText) {
     container.append(article);
   }
 }
-document.title = `${profile.name} | Academic homepage`;
+document.title = profile.name;
 document.getElementById("name").textContent = profile.name;
 const affiliation = document.getElementById("affiliation");
 const institution = profile.affiliationLink;
